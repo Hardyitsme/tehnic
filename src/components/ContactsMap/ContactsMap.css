@@ -1,0 +1,160 @@
+.root_contacts {
+  padding: 4rem 1rem;
+}
+.phone {
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.contacts_grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .contacts_grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.contacts_info {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  padding: 2rem;
+  border-radius: 1rem;
+  color: white;
+}
+
+.contacts_info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.contacts_info p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.contacts_info a {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+.contacts_info a:hover {
+  text-decoration: underline;
+}
+
+.contacts_map {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.map_iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border: none;
+  display: block;
+}
+
+/* Адаптив для планшетов и телефонов */
+@media (max-width: 768px) {
+  .root_contacts {
+    padding: 2rem 0.5rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .contacts_info {
+    padding: 1.2rem;
+  }
+
+  .contacts_info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .contacts_info p {
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+    word-break: break-word;
+  }
+
+  /* Блок с телефонными номерами */
+  .phone {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .phone a {
+    display: inline-block;
+    padding: 0.5rem 0;
+    font-size: 1rem;
+  }
+
+  /* Ссылки мессенджеров */
+  .contacts_info a {
+    display: inline-block;
+    padding: 0.2rem 0;
+  }
+
+  /* Карта */
+  .contacts_map {
+    min-height: 280px;
+  }
+
+  .contacts_map iframe,
+  .map_iframe {
+    min-height: 280px;
+    border-radius: 0.75rem;
+  }
+
+  /* Если внутри iframe есть обёртка */
+  .contacts_map div[style*="position: relative"] {
+    min-height: 280px;
+  }
+}
+
+/* Для очень маленьких экранов (до 480px) */
+@media (max-width: 480px) {
+  .contacts_info {
+    padding: 1rem;
+  }
+
+  .contacts_info h3 {
+    font-size: 1.1rem;
+  }
+
+  .contacts_info p {
+    font-size: 0.85rem;
+  }
+
+  .contacts_map {
+    min-height: 220px;
+  }
+
+  .contacts_map iframe {
+    min-height: 220px;
+  }
+}

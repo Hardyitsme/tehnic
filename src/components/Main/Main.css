@@ -1,0 +1,218 @@
+.root_main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 12vh;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.header_main,
+.main_text_main {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 800px;
+}
+
+.header_main {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.main_text_main {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border-radius: 13px;
+  padding: 0.5rem 1rem;
+}
+
+.main_pic {
+  border-radius: 13px;
+  padding-top: 18px;
+  max-width: 100%;
+  height: auto;
+}
+
+.social_buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.social_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.social_btn img {
+  width: 36px;
+  height: 36px;
+  display: block;
+  object-fit: contain;
+}
+
+.social_btn:hover {
+  transform: translateY(-3px);
+}
+
+.check_price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 1.5rem 2rem;
+  width: 50%;
+  margin: 2rem auto 0 auto;
+  font-weight: bold;
+  font-size: 2rem;
+  color: #ffb400;
+}
+
+.check_price .social_buttons {
+  display: flex;
+  gap: 13px;
+  flex-direction: column;
+  font-weight: 600;
+  width: 100%;
+}
+
+.check_price .social_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  padding: 15px;
+  border-radius: 13px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  font-family: var(--narrow);
+}
+
+.check_price .social_btn img {
+  width: 36px;
+  height: 36px;
+}
+
+/* Индивидуальные цвета кнопок */
+.phones_btn {
+  background: #01ac01;
+}
+
+.maxs_btn {
+  background: linear-gradient(
+    84.8deg,
+    #4cf -0.81%,
+    #4b49df 29.39%,
+    #6641de 80.35%,
+    #93d 101.75%
+  );
+}
+
+.telegrams_btn {
+  background-color: #0088cc;
+}
+
+.check_price .social_btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ========== АДАПТАЦИЯ ПЛАНШЕТЫ (до 1024px) ========== */
+@media (max-width: 1024px) {
+  .main_pic {
+    width: 90%;
+    max-width: 550px;
+  }
+}
+
+/* ========== АДАПТАЦИЯ МОБИЛЬНЫЕ (до 768px) ========== */
+@media (max-width: 768px) {
+  .root_main {
+    padding-top: 6vh;
+    min-height: auto;
+  }
+
+  .header_main {
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .main_text_main {
+    font-size: 1rem;
+    padding: 0.75rem;
+    max-width: 95%;
+  }
+
+  .main_pic {
+    width: 95%;
+    padding-top: 12px;
+  }
+
+  .check_price {
+    width: 90%;
+    font-size: 1.3rem;
+    padding: 1rem;
+    gap: 1rem;
+    margin-top: 1rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .check_price .social_buttons {
+    gap: 10px;
+  }
+
+  .check_price .social_btn {
+    padding: 12px 10px;
+    font-size: 0.9rem;
+    gap: 8px;
+    font-weight: bold;
+  }
+
+  .check_price .social_btn img {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* ========== ОЧЕНЬ МАЛЕНЬКИЕ ТЕЛЕФОНЫ (до 480px) ========== */
+@media (max-width: 480px) {
+  .header_main {
+    font-size: 1.4rem;
+  }
+
+  .main_text_main {
+    font-size: 0.85rem;
+  }
+
+  .check_price {
+    font-size: 1.1rem;
+    padding: 0.8rem;
+  }
+
+  .check_price .social_btn {
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+
+  .check_price .social_btn img {
+    width: 20px;
+    height: 20px;
+  }
+}

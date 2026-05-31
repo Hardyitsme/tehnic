@@ -1,0 +1,103 @@
+.root_hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background-color: black;
+  padding: 0.8rem 1.5rem;
+  flex-wrap: wrap;
+}
+
+.logo_hero {
+  flex-shrink: 0;
+}
+
+.main_text_hero {
+  display: flex;
+  align-items: baseline;
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffb400;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.phone_number {
+  font-weight: bold;
+  color: white;
+  font-size: 1.1rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.phone_number:hover {
+  text-decoration: none;
+}
+
+.social_buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.social_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.social_btn img {
+  width: 46px;
+  height: 46px;
+  display: block;
+  object-fit: contain;
+}
+
+.phone_btn img {
+  width: 57px;
+  height: 57px;
+}
+
+.social_btn:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .root_hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    padding: 1rem;
+  }
+
+  .main_text_hero {
+    font-size: 20px;
+    justify-content: center;
+  }
+
+  .phone_number {
+    white-space: normal;
+    font-size: 1rem;
+  }
+
+  .social_buttons {
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .social_btn {
+    width: 40px;
+    height: 40px;
+  }
+  .social_btn img {
+    width: 22px;
+    height: 22px;
+  }
+}
